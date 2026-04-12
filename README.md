@@ -19,7 +19,7 @@ Included files:
 
 ### Installation
 
-To install, first install the Jay_pdbtool repo (ideally in a conda or pip environment):
+To install, first install the Jay_pdbtool repo (ideally in a conda or pixi environment):
 ```bash
 pip install git+https://github.com/jayunruh/Jay_pdbtools
 ```
@@ -27,3 +27,5 @@ Then install this repo:
 ```bash
 pip install git+https://github.com/jayunruh/Jay_mdtools
 ```
+Note that you can install gromacs in a conda or pixi environment with:
+```conda install gromacs``` or ```pixi add gromacs```.  If you use pixi, the ml gromacs lines in the .sh scripts here need to be changed to ```pixi shell --manifest-path <pixi env location>```
