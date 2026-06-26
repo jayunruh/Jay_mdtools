@@ -2,7 +2,6 @@ import numpy as np
 import pandas as pd
 import MDAnalysis as mda
 import io
-#for local import (can comment out if pdbtools is installed with pip)
 import sys
 sys.path.append('../pdbtools/')
 import jpdbtools2 as jpt
